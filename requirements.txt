@@ -1,0 +1,13 @@
+
+fastf1
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+plotly
+streamlit
+statsmodels
+scikit-learn
+ipykernel
+pytest
