@@ -1,7 +1,51 @@
+# Private archives and local tools
+/Extra/
+/F1_Race_Intelligence_Complete_Project/
 .venv/
+venv/
+.vscode/
+.idea/
+/Microsoft/Windows/PowerShell/ModuleAnalysisCache
+
+# Python, Jupyter, Streamlit and API caches
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.streamlit/cache/
+.streamlit/.cache/
+.streamlit/cache_storage/
+.streamlit_cache/
 cache/
+api_cache/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+
+# Environment files and secrets
 .env
-data/raw/
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+*.pfx
+
+# Temporary files and OS metadata
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Raw API downloads; the dashboard uses data/processed/
+/data/raw/

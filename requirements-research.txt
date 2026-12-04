@@ -1,0 +1,12 @@
+-r requirements.txt
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.4
+statsmodels>=0.14
+fastf1>=3.2
+requests>=2.27,<3
+ipykernel>=6.29
+pytest>=8
+pymupdf>=1.25,<3
+python-docx>=1.1
+pillow>=10
